@@ -1,0 +1,4 @@
+model,macro_f1,accuracy,recall_low,recall_high,f1_low,f1_high
+Majority class,0.200,0.428,1.000,0.000,0.599,0.000
+Persistence (48 h ago),0.707,0.701,0.667,0.707,0.665,0.707
+Random Forest,0.722,0.713,0.683,0.736,0.677,0.701

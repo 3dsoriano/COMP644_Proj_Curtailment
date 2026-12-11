@@ -1,0 +1,9 @@
+gridstatus
+meteostat>=2
+pandas
+numpy
+pyarrow
+pyspark
+requests
+matplotlib
+jupyter
